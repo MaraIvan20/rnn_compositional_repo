@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+abc_rnn_runs/
+abc_continuous_loop_runs/
+abc_variable_cycle_runs/
+figures/
+*.pt
+
+abc_transfer_runs/
