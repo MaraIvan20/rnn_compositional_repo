@@ -1,5 +1,4 @@
-# Interpretable dynamics emerge in recurrent networks trained to generate compositional action sequences
-
+# Interpretable and reusable dynamics emerge through sequence learning
 Mara-Ioana Ivan, Emmanouil Giannakakis, Carlos Wert-Carvajal and Claudia Clopath.
 
 This repository contains the training, evaluation and analysis scripts for the five main figures and supplementary numerical analyses. Run commands from the repository root. The task schematics and final multi-panel manuscript assemblies are separate from these analyses.
