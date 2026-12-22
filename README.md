@@ -72,7 +72,8 @@ The switching experiment applies the instruction schedule (3,2,5), (3,2,5), (9,2
 |---|---|
 | Across-seed count ordering and phase sensitivity (S1) | `figure2ab_count_pca.py` |
 | Additional principal components (S2) | `figure2ab_count_pca.py`, `figure2c_role_symbol.py` |
-| Cross-phase ordinal tuning (S3–S5) | `figure3c_ordinal.py` |
+| Ablations of phase-selective neurons (S3) | `supplementary_phase_neuron_ablation_S3.py` |
+| Cross-phase ordinal tuning (S4–S6) | `figure3c_ordinal.py` |
 
 Only the numerical figure panels used in the main and supplementary figures are rendered. Numerical CSVs, model checkpoints and analysis metadata are retained for reproducibility. Figure 5c displays the two highest- and two lowest-ranked eligible comparison units from the existing selection procedure, using the normalised profiles for cycles 5–6; both analysis windows remain in the saved arrays.
 
@@ -94,7 +95,8 @@ The commands above generate the following figure components (PDF/SVG/PNG unless 
 | S1a,b | `fig2C_joint_count_ordering`, `fig2D_phase_specific_count_sensitivity` |
 | S2a,b | `fig2A_pca23_*`, `fig2B_pca23_*` |
 | S2c | `fig2c_blob_grid_only_pc34`, `fig2c_many_ABC_centroids_pc34` |
-| S3–S5 | `supp_ordinal_position_cross_phase_*_preferring_units` |
+| S3 | `supplementary_ablations` |
+| S4–S6 | `supp_ordinal_position_cross_phase_*_preferring_units` |
 
 The count-trajectory legend is exported separately for figure assembly. The standalone task schematics are not included.
 
